@@ -1,4 +1,3 @@
-// App.tsx — corrigé
 import { Routes, Route }  from 'react-router';
 import { GuildProvider }  from './context/GuildContext';  
 import Navbar             from './components/Navbar';
@@ -8,6 +7,7 @@ import HeroDetailPage     from './pages/HeroDetailPage';
 import QuestsPage         from './pages/QuestPage';
 import BattlePage         from './pages/BattlePage';      
 import NotFoundPage       from './pages/NotFoundPage';
+import LeaderboardPage from './pages/LeaderboardPage';
 
 function App() {
   return (
@@ -22,6 +22,7 @@ function App() {
             <Route path="/heroes/:id" element={<HeroDetailPage />} />
             <Route path="/quests"     element={<QuestsPage />}     />
             <Route path="/battle"     element={<BattlePage />}     /> 
+            <Route path="/leaderboard" element={<LeaderboardPage />} />
             <Route path="*"           element={<NotFoundPage />}   />
           </Routes>
         </main>

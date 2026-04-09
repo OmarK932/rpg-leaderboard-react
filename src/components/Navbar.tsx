@@ -27,6 +27,11 @@ function Navbar() {
           </NavLink>
         </li>
         <li>
+  <NavLink to="/leaderboard" className={({ isActive }) => isActive ? 'active' : ''}>
+    🏆 Leaderboard
+  </NavLink>
+</li>
+        <li>
           <NavLink
             to="/battle"
             className={({ isActive }) =>

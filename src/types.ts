@@ -5,6 +5,7 @@ export type Hero = {
   level:   number;
   hp:      number;
   isAlive: boolean;
+  questsCompleted: number;
 };
  
 export type Quest = {
